@@ -1,0 +1,11 @@
+apiVersion: delivery.citypulse.io/v1
+kind: ServiceDeployment
+metadata:
+  name: admin-frontend
+  owner: data-platform
+spec:
+  provider: render
+  imageRepository: ghcr.io/mustapha-smail-org/admin-frontend
+  health:
+    path: /healthz
+    timeoutSeconds: 300
