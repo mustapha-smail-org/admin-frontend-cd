@@ -3,8 +3,8 @@
 # released in admin-frontend. Placeholders until the first release.
 environment: production
 image:
-  tag: v1.0.0
-  digest: "sha256:3eedaa58015a8314724a23a765164a119ea443f78335178b16a76f0fca4f6c10"
+  tag: v1.0.1
+  digest: "sha256:57eb2f949501731053c3115263135682536bc5943fb95e686693a694fa3c5b90"
 source:
   repository: mustapha-smail-org/admin-frontend
-  commit: "17d44fb0e0eb4a890e0fd8a442bb8193fdede4f1"
+  commit: "0a57cefa1582278e103f02e4798260d1f2171ae4"
